@@ -1,0 +1,19 @@
+node_modules/
+/dist
+/build
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
+.env*.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
